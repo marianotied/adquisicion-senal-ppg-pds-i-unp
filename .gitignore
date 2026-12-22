@@ -1,0 +1,40 @@
+# STM32CubeIDE build products and machine-local workspace
+.metadata/
+Debug/
+Release/
+*.launch
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+*.su
+
+# Proteus and KiCad autosave, history and local UI settings
+.history/
+Project Backups/
+*-backups/
+*.workspace
+*.wbk
+*.kicad_prl
+*.lck
+
+# LabVIEW local backups and installers
+*.lvproj~
+*.vi~
+*.iso
+*.exe
+
+# Informe enviado por separado
+Informe_PPG*.pdf
+Informe_PPG*.docx
+
+# System files
+.DS_Store
+Thumbs.db
+
+
+# Informe y documentos de entrega
+*.pdf
+*.docx
