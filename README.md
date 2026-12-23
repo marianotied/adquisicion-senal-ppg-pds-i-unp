@@ -204,7 +204,3 @@ Los instaladores y herramientas deben obtenerse de sus distribuidores oficiales.
         Comparación_temporal.txt
         Comparación_espectral.txt
         Esprecto_FFT_PPS_Orig.txt
-
-El informe final en PDF se entrega por separado mediante el medio indicado por el docente. Este repositorio contiene los archivos técnicos editables y los registros de la prueba.
-
-
