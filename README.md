@@ -47,7 +47,7 @@ El prototipo utiliza una pinza óptica de transmisión, un LED infrarrojo de apr
 | Ganancia final | Amplificador inversor referenciado a Vref con R9 = R10 = 1 kΩ y potenciómetro RV1 de 100 kΩ. |
 | Interfaz ADC | R11 = 1 kΩ y C10 = 10 nF en el nodo Vout. |
 
-La carpeta [ACONDICIONAMIENTO_V2](ACONDICIONAMIENTO_V2/) contiene el proyecto de KiCad y el diseño de la PCB. El archivo de esquemático `.kicad_sch` queda pendiente de incorporar. Para consultar el circuito de simulación, abre el proyecto de Proteus incluido.
+La carpeta [ACONDICIONAMIENTO_V2](ACONDICIONAMIENTO_V2/) contiene el proyecto de KiCad y el diseño de la PCB. El [esquemático editable de KiCad](ACONDICIONAMIENTO_V2/ACONDICIONAMIENTO_V2.kicad_sch) se incluye junto al diseño de la PCB. Para consultar el circuito de simulación, abre el proyecto de Proteus incluido.
 
 ### Conexión con la NUCLEO-G474RE
 
@@ -185,6 +185,7 @@ Los instaladores y herramientas deben obtenerse de sus distribuidores oficiales.
     ACONDICIONAMIENTO_V2/
         ACONDICIONAMIENTO_V3.pdsprj
         ACONDICIONAMIENTO_V2.kicad_pro
+        ACONDICIONAMIENTO_V2.kicad_sch
         ACONDICIONAMIENTO_V2.kicad_pcb
     PPG_NUCLEO_G474RE/
         PPG_NUCLEO_G474RE.ioc
